@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.4
+
+- Include the patched dependencies from the default branch in the public source release, retaining the full dependency audit.
+- Clarify the primary-computer reference in the Rekordbox workflow guidance.
+
 ## 0.4.2
 
 - Simplify set position to Beginning, Middle and End, initially showing the agent suggestion.
